@@ -15,7 +15,7 @@ module zynq_pl_top (
     end
 
     reg         rst_n_d1 = 1'b1, rst_n_d2 = 1'b1;
-    reg [1:0]   led_n_d1 = 1'b1, led_n_d2 = 1'b1;
+    reg [1:0]   key_n_d1 = 2'b11, key_n_d2 = 2'b11;
 
     always @(posedge sys_clk) begin
         rst_n_d1 <= pl_rst_n;
