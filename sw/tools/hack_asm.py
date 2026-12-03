@@ -57,11 +57,11 @@ def build_symbol_table() -> dict[str, int]:
         "THAT": 4,
         "SCREEN": 16384,
         "KBD": 24576,
-        "LED": 16384,
-        "KEY": 16385,
-        "UART_STAT": 16386,
-        "UART_DATA": 16387,
-        "TIMER_MS": 16388,
+        "LED": 28672,
+        "KEY": 28673,
+        "UART_STAT": 28674,
+        "UART_DATA": 28675,
+        "TIMER_MS": 28676,
     }
     for i in range(16):
         symbols[f"R{i}"] = i
